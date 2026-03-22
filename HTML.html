@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>CareerTech Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+<p id="msgBox" style="color:#00ffb3; font-weight:bold;"></p>
+
+<div class="login-box">
+
+<h1>🚀 CareerTech</h1>
+<p>AI Career Intelligence Platform</p>
+
+<input type="text" id="username" placeholder="Username">
+<input type="password" id="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<p id="loginError" class="error"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+if(params.get("msg") === "logout"){
+document.getElementById("msgBox").innerText =
+"✅ Logged out successfully!";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>CareerTech Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard">
+
+<div class="topbar">
+<h2>🚀 CareerTech</h2>
+<button onclick="logout()" class="logout-btn">Logout</button>
+</div>
+
+<div class="main-container">
+
+<h1>CareerTech</h1>
+<p class="subtitle">AI-Powered Skill Intelligence Platform</p>
+
+<label>👤 Name</label>
+<input type="text" id="name" placeholder="Enter your name">
+
+<label>💻 Skills (skill:level)</label>
+<input type="text" id="skills"
+placeholder="html:3, css:3, javascript:4, react:2, node:2, python:3, sql:2">
+
+<label>📊 Experience Level</label>
+<select id="level">
+<option>Beginner</option>
+<option>Intermediate</option>
+<option>Advanced</option>
+</select>
+
+<button onclick="goToResults()" class="analyze-btn">
+Analyze Career
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
